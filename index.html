@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Manager</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Task Manager</h1>
+        <button id="dark-toggle" type="button" aria-label="Toggle dark mode">Dark Mode</button>
+    </header>
+    <main>
+        <section class="task-input">
+            <label for="task-input">Add a new task:</label>
+            <input type="text" id="task-input" placeholder="Enter task description" aria-describedby="task-help">
+            <button id="add-task" type="button" disabled>Add Task</button>
+            <p id="task-help" class="sr-only">Press Enter or click Add Task to add the task to your list.</p>
+        </section>
+        <section class="task-list">
+            <h2>Your Tasks</h2>
+            <div class="filter-buttons">
+                <button id="filter-all" class="filter-btn active" type="button">All</button>
+                <button id="filter-pending" class="filter-btn" type="button">Pending</button>
+                <button id="filter-completed" class="filter-btn" type="button">Completed</button>
+            </div>
+            <ul id="tasks" aria-label="List of tasks">
+                <!-- Tasks will be added here dynamically -->
+            </ul>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
